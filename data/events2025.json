@@ -1,0 +1,87 @@
+[
+  {
+    "nama": "Festival Imlek",
+    "lokasi": "Jakarta, Surabaya, Medan",
+    "bulan": "Januari",
+    "deskripsi": "Perayaan Tahun Baru Imlek dengan barongsai, pertunjukan seni, dan kuliner khas Tionghoa.",
+    "tanggal": "29 Januari 2025"
+  },
+  {
+    "nama": "Nyepi - Hari Raya Saka",
+    "lokasi": "Bali",
+    "bulan": "Maret",
+    "deskripsi": "Hari Raya Nyepi dengan ritual Ogoh-ogoh dan hari keheningan di Bali.",
+    "tanggal": "29 Maret 2025"
+  },
+  {
+    "nama": "Festival Krakatau",
+    "lokasi": "Lampung",
+    "bulan": "April",
+    "deskripsi": "Festival budaya Lampung dengan tari tradisional, musik, dan kuliner khas.",
+    "tanggal": "15-17 April 2025"
+  },
+  {
+    "nama": "Waisak",
+    "lokasi": "Borobudur, Jawa Tengah",
+    "bulan": "Mei",
+    "deskripsi": "Perayaan Hari Raya Waisak di Candi Borobudur dengan prosesi dan doa bersama.",
+    "tanggal": "12 Mei 2025"
+  },
+  {
+    "nama": "Pesta Kesenian Bali",
+    "lokasi": "Bali",
+    "bulan": "Juni",
+    "deskripsi": "Festival kesenian terbesar di Bali dengan parade, tari, musik, dan pameran.",
+    "tanggal": "14 Juni - 12 Juli 2025"
+  },
+  {
+    "nama": "Festival Danau Toba",
+    "lokasi": "Sumatera Utara",
+    "bulan": "Juli",
+    "deskripsi": "Festival budaya Batak dengan tarian Tor-tor, musik tradisional, dan kuliner khas.",
+    "tanggal": "18-20 Juli 2025"
+  },
+  {
+    "nama": "Dieng Culture Festival",
+    "lokasi": "Wonosobo, Jawa Tengah",
+    "bulan": "Agustus",
+    "deskripsi": "Festival budaya Dieng dengan ritual cukur rambut gimbal dan festival lampion.",
+    "tanggal": "2-3 Agustus 2025"
+  },
+  {
+    "nama": "Pacu Jalur",
+    "lokasi": "Riau",
+    "bulan": "Agustus",
+    "deskripsi": "Lomba perahu tradisional khas Riau yang meriah dengan ratusan peserta.",
+    "tanggal": "17 Agustus 2025"
+  },
+  {
+    "nama": "Festival Erau",
+    "lokasi": "Tenggarong, Kalimantan Timur",
+    "bulan": "September",
+    "deskripsi": "Festival budaya Kutai dengan tarian tradisional, musik, dan pameran kerajinan.",
+    "tanggal": "24-28 September 2025"
+  },
+  {
+    "nama": "Festival Budaya Betawi",
+    "lokasi": "Jakarta",
+    "bulan": "Oktober",
+    "deskripsi": "Festival budaya Betawi dengan ondel-ondel, lenong, dan kuliner khas Jakarta.",
+    "tanggal": "10-12 Oktober 2025"
+  },
+  {
+    "nama": "Indonesia Menari",
+    "lokasi": "Beberapa kota besar di Indonesia",
+    "bulan": "November",
+    "deskripsi": "Festival tari massal yang menggabungkan tradisional dan modern di berbagai kota.",
+    "tanggal": "10 November 2025"
+  },
+  {
+    "nama": "Festival Seni Budaya Aceh",
+    "lokasi": "Banda Aceh",
+    "bulan": "Desember",
+    "deskripsi": "Festival budaya Aceh dengan tari Saman, musik tradisional, dan kuliner khas.",
+    "tanggal": "15-17 Desember 2025"
+  }
+]
+

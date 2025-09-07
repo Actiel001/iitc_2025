@@ -1,0 +1,383 @@
+{
+  "ACEH": {
+    "name": "Aceh",
+    "capital": "Banda Aceh",
+    "culture": "Budaya Aceh sangat kental dengan nilai-nilai Islam. Terkenal dengan Tari Saman yang merupakan warisan dunia UNESCO.",
+    "food": "Mie Aceh, Rendang Aceh, Gulai Kambing",
+    "dance": "Tari Saman",
+    "traditional_house": "Rumoh Aceh",
+    "image": "images/rCYTMY5gIiVX.jpg",
+    "province_map": "province_maps/aceh.jpg"
+  },
+  "SUMATERA_UTARA": {
+    "name": "Sumatera Utara",
+    "capital": "Medan",
+    "culture": "Budaya Batak yang kaya dengan tradisi musik dan arsitektur unik. Terkenal dengan Danau Toba.",
+    "food": "Bika Ambon, Soto Medan, Arsik",
+    "dance": "Tari Tor-tor",
+    "traditional_house": "Rumah Bolon",
+    "image": "images/ud6kb6fooDSd.jpg",
+    "province_map": "province_maps/sumatera_utara.jpg"
+  },
+  "SUMATERA_BARAT": {
+    "name": "Sumatera Barat",
+    "capital": "Padang",
+    "culture": "Budaya Minangkabau dengan sistem matrilineal dan filosofi 'Adat Basandi Syarak, Syarak Basandi Kitabullah'.",
+    "food": "Rendang, Dendeng Balado, Gulai Tunjang",
+    "dance": "Tari Piring",
+    "traditional_house": "Rumah Gadang",
+    "image": "images/MKRKpplQZhPc.jpg",
+    "province_map": "province_maps/sumatera_barat.jpg"
+  },
+  "RIAU": {
+    "name": "Riau",
+    "capital": "Pekanbaru",
+    "culture": "Budaya Melayu yang kental dengan tradisi kesultanan dan seni sastra.",
+    "food": "Gulai Ikan Patin, Bolu Kemojo, Asam Pedas",
+    "dance": "Tari Zapin",
+    "traditional_house": "Rumah Lontiok",
+    "image": "images/yDH0tDM41LJG.jpg",
+    "province_map": "province_maps/riau.jpg"
+  },
+  "KEPULAUAN_RIAU": {
+    "name": "Kepulauan Riau",
+    "capital": "Tanjung Pinang",
+    "culture": "Perpaduan budaya Melayu, Tionghoa, dan maritim dengan tradisi perdagangan yang kuat.",
+    "food": "Gonggong, Otak-otak Batam, Lakse",
+    "dance": "Tari Zapin",
+    "traditional_house": "Rumah Limas",
+    "image": "images/CzNm6TTKoHsA.jpg",
+    "province_map": "province_maps/kepulauan_riau.jpg"
+  },
+  "JAMBI": {
+    "name": "Jambi",
+    "capital": "Jambi",
+    "culture": "Budaya Melayu Jambi dengan tradisi kerajaan dan kearifan lokal suku Batin.",
+    "food": "Gulai Ikan Semah, Tempoyak, Dendeng Batokok",
+    "dance": "Tari Sekapur Sirih",
+    "traditional_house": "Rumah Panggung",
+    "image": "images/LXjH2OZGaG0p.jpg",
+    "province_map": "province_maps/jambi.jpg"
+  },
+  "SUMATERA_SELATAN": {
+    "name": "Sumatera Selatan",
+    "capital": "Palembang",
+    "culture": "Warisan Kerajaan Sriwijaya dengan budaya maritim dan perdagangan yang kaya.",
+    "food": "Pempek, Tekwan, Model",
+    "dance": "Tari Gending Sriwijaya",
+    "traditional_house": "Rumah Limas",
+    "image": "images/jdI0UX14g7gQ.jpg",
+    "province_map": "province_maps/sumatera_selatan.jpg"
+  },
+  "BANGKA_BELITUNG": {
+    "name": "Bangka Belitung",
+    "capital": "Pangkal Pinang",
+    "culture": "Perpaduan budaya Melayu, Tionghoa, dan Jawa dengan tradisi pertambangan timah.",
+    "food": "Mie Belitung, Gangan, Lempah Kuning",
+    "dance": "Tari Campak",
+    "traditional_house": "Rumah Limas",
+    "image": "images/Jzt9cT5i7R5r.jpg",
+    "province_map": "province_maps/bangka_belitung.jpg"
+  },
+  "BENGKULU": {
+    "name": "Bengkulu",
+    "capital": "Bengkulu",
+    "culture": "Budaya Rejang dengan pengaruh Minangkabau dan tradisi pertanian.",
+    "food": "Pendap, Gulai Ikan Mas, Bagar Hiu",
+    "dance": "Tari Andun",
+    "traditional_house": "Rumah Rakyat",
+    "image": "images/rCYTMY5gIiVX.jpg",
+    "province_map": "province_maps/bengkulu.jpg"
+  },
+  "LAMPUNG": {
+    "name": "Lampung",
+    "capital": "Bandar Lampung",
+    "culture": "Budaya Lampung dengan tradisi adat Pepadun dan Saibatin serta kain tapis yang indah.",
+    "food": "Seruit, Gulai Taboh, Tempura",
+    "dance": "Tari Bedana",
+    "traditional_house": "Nuwou Sesat",
+    "image": "images/ud6kb6fooDSd.jpg",
+    "province_map": "province_maps/lampung.jpg"
+  },
+  "DKI_JAKARTA": {
+    "name": "DKI Jakarta",
+    "capital": "Jakarta",
+    "culture": "Budaya Betawi sebagai hasil akulturasi berbagai suku bangsa di Indonesia.",
+    "food": "Kerak Telor, Soto Betawi, Gado-gado",
+    "dance": "Tari Yapong",
+    "traditional_house": "Rumah Kebaya",
+    "image": "images/MKRKpplQZhPc.jpg",
+    "province_map": "province_maps/dki_jakarta.jpg"
+  },
+  "JAWA_BARAT": {
+    "name": "Jawa Barat",
+    "capital": "Bandung",
+    "culture": "Budaya Sunda yang halus dengan filosofi 'Silih Asih, Silih Asah, Silih Asuh'.",
+    "food": "Nasi Timbel, Pecel Lele, Batagor",
+    "dance": "Tari Jaipong",
+    "traditional_house": "Rumah Julang Ngapak",
+    "image": "images/yDH0tDM41LJG.jpg",
+    "province_map": "province_maps/jawa_barat.jpg"
+  },
+  "BANTEN": {
+    "name": "Banten",
+    "capital": "Serang",
+    "culture": "Budaya Banten dengan pengaruh Islam yang kuat dan tradisi kesultanan.",
+    "food": "Sate Bandeng, Rabeg, Angeun Lada",
+    "dance": "Tari Saman Banten",
+    "traditional_house": "Rumah Julang Ngapak",
+    "image": "images/CzNm6TTKoHsA.jpg",
+    "province_map": "province_maps/banten.jpg"
+  },
+  "JAWA_TENGAH": {
+    "name": "Jawa Tengah",
+    "capital": "Semarang",
+    "culture": "Pusat budaya Jawa dengan keraton, batik, dan filosofi hidup yang mendalam.",
+    "food": "Gudeg, Soto Kudus, Lumpia Semarang",
+    "dance": "Tari Bedhaya",
+    "traditional_house": "Rumah Joglo",
+    "image": "images/LXjH2OZGaG0p.jpg",
+    "province_map": "province_maps/jawa_tengah.jpg"
+  },
+  "DAERAH_ISTIMEWA_YOGYAKARTA": {
+    "name": "DI Yogyakarta",
+    "capital": "Yogyakarta",
+    "culture": "Istimewa sebagai pusat budaya Jawa dan pendidikan dengan Keraton Yogyakarta.",
+    "food": "Gudeg, Bakpia, Tahu Gimbal",
+    "dance": "Tari Serimpi",
+    "traditional_house": "Rumah Joglo",
+    "image": "images/jdI0UX14g7gQ.jpg",
+    "province_map": "province_maps/daerah_istimewa_yogyakarta.jpg"
+  },
+  "JAWA_TIMUR": {
+    "name": "Jawa Timur",
+    "capital": "Surabaya",
+    "culture": "Perpaduan budaya Jawa dan Madura dengan semangat arek yang dinamis.",
+    "food": "Rawon, Rujak Cingur, Soto Lamongan",
+    "dance": "Tari Reog Ponorogo",
+    "traditional_house": "Rumah Joglo",
+    "image": "images/Jzt9cT5i7R5r.jpg",
+    "province_map": "province_maps/jawa_timur.jpg"
+  },
+  "BALI": {
+    "name": "Bali",
+    "capital": "Denpasar",
+    "culture": "Budaya Hindu Bali yang unik dengan tradisi upacara, seni, dan filosofi Tri Hita Karana.",
+    "food": "Bebek Betutu, Lawar, Sate Lilit",
+    "dance": "Tari Kecak",
+    "traditional_house": "Rumah Gapura Candi Bentar",
+    "image": "images/rCYTMY5gIiVX.jpg",
+    "province_map": "province_maps/bali.jpg"
+  },
+  "NUSA_TENGGARA_BARAT": {
+    "name": "Nusa Tenggara Barat",
+    "capital": "Mataram",
+    "culture": "Perpaduan budaya Sasak dan Sumbawa dengan tradisi Islam yang kuat.",
+    "food": "Ayam Taliwang, Plecing Kangkung, Sate Rembiga",
+    "dance": "Tari Gendang Beleq",
+    "traditional_house": "Rumah Dalam Loka",
+    "image": "images/ud6kb6fooDSd.jpg",
+    "province_map": "province_maps/nusa_tenggara_barat.jpg"
+  },
+  "NUSA_TENGGARA_TIMUR": {
+    "name": "Nusa Tenggara Timur",
+    "capital": "Kupang",
+    "culture": "Keanekaragaman budaya suku-suku di Flores, Timor, dan pulau-pulau sekitarnya.",
+    "food": "Se'i, Jagung Bose, Ikan Bakar",
+    "dance": "Tari Caci",
+    "traditional_house": "Rumah Musalaki",
+    "image": "images/MKRKpplQZhPc.jpg",
+    "province_map": "province_maps/nusa_tenggara_timur.jpg"
+  },
+  "KALIMANTAN_BARAT": {
+    "name": "Kalimantan Barat",
+    "capital": "Pontianak",
+    "culture": "Perpaduan budaya Dayak, Melayu, dan Tionghoa dengan tradisi sungai.",
+    "food": "Bubur Pedas, Chai Kwe, Pengkang",
+    "dance": "Tari Monong",
+    "traditional_house": "Rumah Betang",
+    "image": "images/yDH0tDM41LJG.jpg",
+    "province_map": "province_maps/kalimantan_barat.jpg"
+  },
+  "KALIMANTAN_TENGAH": {
+    "name": "Kalimantan Tengah",
+    "capital": "Palangka Raya",
+    "culture": "Budaya Dayak dengan kepercayaan Kaharingan dan tradisi hutan.",
+    "food": "Juhu Singkah, Wadi, Kalumpe",
+    "dance": "Tari Kanjan",
+    "traditional_house": "Rumah Betang",
+    "image": "images/CzNm6TTKoHsA.jpg",
+    "province_map": "province_maps/kalimantan_tengah.jpg"
+  },
+  "KALIMANTAN_SELATAN": {
+    "name": "Kalimantan Selatan",
+    "capital": "Banjarmasin",
+    "culture": "Budaya Banjar dengan tradisi sungai dan perdagangan serta Islam yang kuat.",
+    "food": "Soto Banjar, Ketupat Kandangan, Amplang",
+    "dance": "Tari Baksa Kembang",
+    "traditional_house": "Rumah Bubungan Tinggi",
+    "image": "images/LXjH2OZGaG0p.jpg",
+    "province_map": "province_maps/kalimantan_selatan.jpg"
+  },
+  "KALIMANTAN_TIMUR": {
+    "name": "Kalimantan Timur",
+    "capital": "Samarinda",
+    "culture": "Budaya Dayak dan Kutai dengan tradisi kerajaan dan kekayaan alam.",
+    "food": "Ayam Cincane, Nasi Bekepor, Sambal Raja",
+    "dance": "Tari Gong",
+    "traditional_house": "Rumah Lamin",
+    "image": "images/jdI0UX14g7gQ.jpg",
+    "province_map": "province_maps/kalimantan_timur.jpg"
+  },
+  "KALIMANTAN_UTARA": {
+    "name": "Kalimantan Utara",
+    "capital": "Tanjung Selor",
+    "culture": "Budaya Dayak Lundayeh dan Tidung dengan tradisi hutan dan sungai.",
+    "food": "Kepiting Soka, Ikan Jelawat, Manisan Kedondong",
+    "dance": "Tari Kancet Papatai",
+    "traditional_house": "Rumah Baloy",
+    "image": "images/Jzt9cT5i7R5r.jpg",
+    "province_map": "province_maps/kalimantan_utara.jpg"
+  },
+  "SULAWESI_UTARA": {
+    "name": "Sulawesi Utara",
+    "capital": "Manado",
+    "culture": "Budaya Minahasa dengan tradisi Kristen yang kuat dan semangat gotong royong.",
+    "food": "Tinutuan, Rica-rica, Cakalang Fufu",
+    "dance": "Tari Maengket",
+    "traditional_house": "Rumah Walewangko",
+    "image": "images/rCYTMY5gIiVX.jpg",
+    "province_map": "province_maps/sulawesi_utara.jpg"
+  },
+  "GORONTALO": {
+    "name": "Gorontalo",
+    "capital": "Gorontalo",
+    "culture": "Budaya Gorontalo dengan tradisi Islam dan adat istiadat yang unik.",
+    "food": "Binte Biluhuta, Ilabulo, Sup Ikan",
+    "dance": "Tari Saronde",
+    "traditional_house": "Rumah Dulohupa",
+    "image": "images/ud6kb6fooDSd.jpg",
+    "province_map": "province_maps/gorontalo.jpg"
+  },
+  "SULAWESI_TENGAH": {
+    "name": "Sulawesi Tengah",
+    "capital": "Palu",
+    "culture": "Keanekaragaman budaya suku Kaili, Pamona, dan lainnya dengan tradisi megalitik.",
+    "food": "Kaledo, Uta Dada, Lawar Kuwaci",
+    "dance": "Tari Lumense",
+    "traditional_house": "Rumah Souraja",
+    "image": "images/MKRKpplQZhPc.jpg",
+    "province_map": "province_maps/sulawesi_tengah.jpg"
+  },
+  "SULAWESI_BARAT": {
+    "name": "Sulawesi Barat",
+    "capital": "Mamuju",
+    "culture": "Budaya Mandar dengan tradisi pelayaran dan perdagangan maritim.",
+    "food": "Jepa, Bau Peapi, Ikan Bakar Mandar",
+    "dance": "Tari Pattudu",
+    "traditional_house": "Rumah Boyang",
+    "image": "images/yDH0tDM41LJG.jpg",
+    "province_map": "province_maps/sulawesi_barat.jpg"
+  },
+  "SULAWESI_SELATAN": {
+    "name": "Sulawesi Selatan",
+    "capital": "Makassar",
+    "culture": "Budaya Bugis-Makassar dengan tradisi pelayaran dan kerajaan yang kuat.",
+    "food": "Coto Makassar, Konro, Pallubasa",
+    "dance": "Tari Bosara",
+    "traditional_house": "Rumah Tongkonan",
+    "image": "images/CzNm6TTKoHsA.jpg",
+    "province_map": "province_maps/sulawesi_selatan.jpg"
+  },
+  "SULAWESI_TENGGARA": {
+    "name": "Sulawesi Tenggara",
+    "capital": "Kendari",
+    "culture": "Budaya Tolaki dan Buton dengan tradisi maritim dan pertanian.",
+    "food": "Kasuami, Lapa-lapa, Ikan Parende",
+    "dance": "Tari Balumpa",
+    "traditional_house": "Rumah Banua Tada",
+    "image": "images/LXjH2OZGaG0p.jpg",
+    "province_map": "province_maps/sulawesi_tenggara.jpg"
+  },
+  "MALUKU": {
+    "name": "Maluku",
+    "capital": "Ambon",
+    "culture": "Budaya Maluku dengan tradisi maritim, musik, dan pela gandong.",
+    "food": "Papeda, Ikan Kuah Pala, Sagu Lempeng",
+    "dance": "Tari Cakalele",
+    "traditional_house": "Rumah Baileo",
+    "image": "images/jdI0UX14g7gQ.jpg",
+    "province_map": "province_maps/maluku.jpg"
+  },
+  "MALUKU_UTARA": {
+    "name": "Maluku Utara",
+    "capital": "Ternate",
+    "culture": "Budaya kesultanan dengan tradisi rempah-rempah dan perdagangan.",
+    "food": "Gohu Ikan, Ikan Asar, Sagu Bakar",
+    "dance": "Tari Soya-soya",
+    "traditional_house": "Rumah Sasadu",
+    "image": "images/Jzt9cT5i7R5r.jpg",
+    "province_map": "province_maps/maluku_utara.jpg"
+  },
+  "PAPUA": {
+    "name": "Papua",
+    "capital": "Jayapura",
+    "culture": "Keanekaragaman budaya suku-suku asli Papua dengan tradisi dan kepercayaan unik.",
+    "food": "Papeda, Ikan Bakar, Sagu",
+    "dance": "Tari Yospan",
+    "traditional_house": "Rumah Honai",
+    "image": "images/rCYTMY5gIiVX.jpg",
+    "province_map": "province_maps/papua.jpg"
+  },
+  "PAPUA_BARAT": {
+    "name": "Papua Barat",
+    "capital": "Manokwari",
+    "culture": "Budaya suku-suku asli Papua dengan tradisi laut dan hutan.",
+    "food": "Ikan Bakar, Sagu, Ulat Sagu",
+    "dance": "Tari Wor",
+    "traditional_house": "Rumah Mod Aki Aksa",
+    "image": "images/ud6kb6fooDSd.jpg",
+    "province_map": "province_maps/papua_barat.jpg"
+  },
+  "PAPUA_SELATAN": {
+    "name": "Papua Selatan",
+    "capital": "Merauke",
+    "culture": "Budaya suku Marind dengan tradisi berburu dan bertani.",
+    "food": "Sagu, Ikan Bakar, Kangkung Tumis",
+    "dance": "Tari Musyoh",
+    "traditional_house": "Rumah Gotong Royong",
+    "image": "images/MKRKpplQZhPc.jpg",
+    "province_map": "province_maps/papua_selatan.jpg"
+  },
+  "PAPUA_TENGAH": {
+    "name": "Papua Tengah",
+    "capital": "Nabire",
+    "culture": "Budaya suku Mee dan Ekagi dengan tradisi pegunungan.",
+    "food": "Sagu, Ubi Bakar, Ikan Sungai",
+    "dance": "Tari Perang",
+    "traditional_house": "Rumah Ebai",
+    "image": "images/yDH0tDM41LJG.jpg",
+    "province_map": "province_maps/papua_tengah.jpg"
+  },
+  "PAPUA_PEGUNUNGAN": {
+    "name": "Papua Pegunungan",
+    "capital": "Jayawijaya",
+    "culture": "Budaya suku Dani dengan tradisi pegunungan dan pertanian.",
+    "food": "Ubi Bakar, Sagu, Sayur Pakis",
+    "dance": "Tari Perang Dani",
+    "traditional_house": "Rumah Honai",
+    "image": "images/CzNm6TTKoHsA.jpg",
+    "province_map": "province_maps/papua_pegunungan.jpg"
+  },
+  "PAPUA_BARAT_DAYA": {
+    "name": "Papua Barat Daya",
+    "capital": "Sorong",
+    "culture": "Budaya suku Arfak dengan tradisi laut dan hutan.",
+    "food": "Ikan Bakar, Sagu, Sayur Gedi",
+    "dance": "Tari Arfak",
+    "traditional_house": "Rumah Kaki Seribu",
+    "image": "images/LXjH2OZGaG0p.jpg",
+    "province_map": "province_maps/papua_barat_daya.jpg"
+  }
+}
+
